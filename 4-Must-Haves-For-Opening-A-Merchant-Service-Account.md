@@ -1,6 +1,6 @@
 Whether it is small businesses or large retailers, everyone has set up merchant services accounts to retain customers and enable faster transactions. Carrying cash is not to mention, risky. The invention of the credit card has liberated millions of users from the hassle of stocking up on paper currency. And while e-commerce has fueled payment gateways, a credit card remains popular and is accepted in probably every corner of the globe. Global Processing Systems is one of the largest merchant processors in the United States.
 
-**How to get a merchant account for your business**
+## How to get a merchant account for your business
 
 To define a merchant account, it is a special bank account opened for holding funds captured from debit and credit card sales. Credit card companies make money by charging the retailer for using their payment method, whereas the issuing banks charge the customer for using the credit cards. 
 Opening a merchant account requires filling up a form and submitting it to the service provider. However, here are a few checks that you need to do:
