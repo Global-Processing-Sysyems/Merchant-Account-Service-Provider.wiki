@@ -1,4 +1,7 @@
-Whether it is small businesses or large retailers, everyone has set up merchant services accounts to retain customers and enable faster transactions. Carrying cash is not to mention, risky. The invention of the credit card has liberated millions of users from the hassle of stocking up on paper currency. And while e-commerce has fueled payment gateways, a credit card remains popular and is accepted in probably every corner of the globe. Global Processing Systems is one of the largest merchant processors in the United States.
+![Global Processing Systems](http://www.gprocessing.com/wp-content/uploads/2012/07/whychooseus.jpg)
+
+
+Whether it is small businesses or large retailers, everyone has set up merchant services accounts to retain customers and enable faster transactions. Carrying cash is not to mention, risky. The invention of the credit card has liberated millions of users from the hassle of stocking up on paper currency. And while e-commerce has fueled payment gateways, a credit card remains popular and is accepted in probably every corner of the globe. [Global Processing Systems](http://www.gprocessing.com/) is one of the largest merchant processors in the United States.
 
 ## How to get a merchant account for your business
 
@@ -23,4 +26,5 @@ Keeping as many required documents handy saves you the time and hassle of scramb
 
 Data security needs to be your top priority to protect your business from fraudsters and hackers. Merchant service accounts can see huge amounts being transacted. Avoid the risk of data theft by installing hardware and software that is PCI DSS (Payment Card Industry Data Security Standard) – compliant. Get anti-virus and anti-phishing software installed. Set a strong password for your Merchant account. 
 You could attract a high penalty for data leak and any financial loss-situation faced by the merchant service provider on account of lax security. 
-Global Processing Systems is your one-stop shop for all your merchant service solutions. With our state-of-the-art technology and competent pricing system, we offer the best in merchant services for your business.
+
+[Global Processing Systems](http://www.gprocessing.com/getting-started/why-choose-us/) is your one-stop shop for all your merchant service solutions. With our state-of-the-art technology and competent pricing system, we offer the best in merchant services for your business.
