@@ -10,7 +10,7 @@ Opening a merchant account requires filling up a form and submitting it to the s
 When you are looking to open a merchant account, make sure that you are aware of all the charges that the merchant service provider is charging. Fees range from monthly to per-transaction, interchange rate, discount rate, retrieval fee, etc. Depending on the type of transactions that you anticipate in your business (a few large amount transactions or numerous small-amount transactions), you need to select the merchant account service provider that charges a low monthly fee and a certain percentage of your transaction. Experts from credit card processors can also recommend the best pricing option for you.
 Also, read the terms and conditions carefully before signing on the dotted line.
 
-2. Get a credit check
+### 2. Get a credit check
 
 Before authorizing a merchant account, most merchant service banks require an in-depth credit check of your and your company’s business history. Since payment processors like Visa, Mastercard and their partnering banks take on a certain level of risk by granting you a merchant account, your business’s financial well-being is crucial to them. Get an underwriter to make a thorough report of your business account and credit history. 
 
